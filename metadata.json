@@ -1,0 +1,6 @@
+{
+  "name": "1989 Cafe",
+  "description": "A nostalgic Cambodian café website inspired by late 1980s Khmer café culture in Siem Reap, featuring our heritage story, signature menu, photo gallery, and location.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
